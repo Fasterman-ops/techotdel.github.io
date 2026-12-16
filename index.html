@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">К содержимому</a>
@@ -75,13 +75,14 @@
     <p class="lb-cap" id="lb-cap"></p>
   </div>
 
+  <!-- ?v=3 в адресах файлов нужен, чтобы браузеры не показывали старую версию из кэша. Поменяли файлы — увеличьте число (v=4, v=5...) в этих строках и в строке со style.css. -->
   <!-- ДАННЫЕ САЙТА (их можно и нужно править руками). Порядок подключения важен. -->
-  <script src="data/settings.js"></script>
-  <script src="data/content.js"></script>
-  <script src="data/projects.js"></script>
-  <script src="data/services.js"></script>
+  <script src="data/settings.js?v=3"></script>
+  <script src="data/content.js?v=3"></script>
+  <script src="data/projects.js?v=3"></script>
+  <script src="data/services.js?v=3"></script>
 
   <!-- Логика сайта (обычно не трогать) -->
-  <script src="assets/app.js"></script>
+  <script src="assets/app.js?v=3"></script>
 </body>
 </html>
