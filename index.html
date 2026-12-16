@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ТЕХОТДЕЛ — павильоны и террасы под ключ в Сочи</title>
+  <meta name="description" content="Строим павильоны, террасы, навесы и веранды в Большом Сочи под ключ за 35 дней. 70 000 ₽ за м², собственная бригада, договор, гарантия 12 месяцев. Калькулятор стоимости.">
+  <meta name="theme-color" content="#2B2E33">
+  <meta name="color-scheme" content="light">
+
+  <!-- Для красивой ссылки в мессенджерах: положите картинку 1200×630 в images/og.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="ТЕХОТДЕЛ — павильоны и террасы под ключ в Сочи">
+  <meta property="og:description" content="Строим за 35 дней, 70 000 ₽/м² под ключ, гарантия 12 месяцев.">
+  <meta property="og:image" content="images/og.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="#home" aria-label="ТЕХОТДЕЛ — на главную">
+        <svg class="brand-mark" viewBox="0 0 100 78" aria-hidden="true" focusable="false">
+          <rect x="6" y="6" width="88" height="66" rx="9" fill="none" stroke="#F5F2EC" stroke-width="9"/>
+          <path d="M64 6V72" stroke="#C89B6D" stroke-width="9"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name" data-brand>ТЕХОТДЕЛ</span>
+          <span class="brand-sub" data-descriptor>строительство павильонов</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основное меню"><ul id="nav-list"></ul></nav>
+      <a class="btn btn-primary header-phone" data-phone-btn href="tel:+79890802249">Позвонить</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню">
+        <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page" id="page-home" data-page="home" hidden></section>
+    <section class="page" id="page-services" data-page="services" hidden></section>
+    <section class="page" id="page-projects" data-page="projects" hidden></section>
+    <section class="page" id="page-calc" data-page="calc" hidden></section>
+    <section class="page" id="page-about" data-page="about" hidden></section>
+    <section class="page" id="page-contacts" data-page="contacts" hidden></section>
+    <section class="page" id="page-privacy" data-page="privacy" hidden></section>
+    <noscript>
+      <div class="ns wrap">
+        <h1>ТЕХОТДЕЛ — павильоны и террасы под ключ в Сочи</h1>
+        <p>Для работы сайта нужен включённый JavaScript. Позвоните нам: <a href="tel:+79890802249">8 989 080-22-49</a>, почта <a href="mailto:Fasterman@mail.ru">Fasterman@mail.ru</a>. Офис: Сочи, ул. Гагарина, 72/1.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <div class="mobile-bar" id="mobile-bar"></div>
+
+  <!-- Просмотр фото -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <div class="lb-stage">
+      <button class="lb-btn lb-close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <img class="lb-img" alt="">
+      <button class="lb-btn lb-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p class="lb-cap" id="lb-cap"></p>
+  </div>
+
+  <!-- ДАННЫЕ САЙТА (их можно и нужно править руками). Порядок подключения важен. -->
+  <script src="data/settings.js"></script>
+  <script src="data/content.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="data/services.js"></script>
+
+  <!-- Логика сайта (обычно не трогать) -->
+  <script src="assets/app.js"></script>
+</body>
+</html>
