@@ -423,7 +423,7 @@
     }).join('');
 
     $('#footer').innerHTML = '<div class="wrap"><div class="foot-grid">' +
-      '<div class="foot-brand"><a class="brand" href="#home"><svg class="brand-mark" viewBox="0 0 100 78" aria-hidden="true"><rect x="6" y="6" width="88" height="66" rx="9" fill="none" stroke="#F5F2EC" stroke-width="9"/><path d="M64 6V72" stroke="#C89B6D" stroke-width="9"/></svg>' +
+      '<div class="foot-brand"><a class="brand" href="#home"><img class="brand-mark" src="assets/mark-inverse.svg" alt="" width="46" height="46">' +
       '<span class="brand-text"><span class="brand-name">' + esc(co.brand) + '</span><span class="brand-sub">' + esc(co.descriptor) + '</span></span></a><p>' + esc(C.footer.text) + '</p></div>' +
       '<div><h2>Разделы</h2><ul>' + C.nav.map(function (n) { return '<li><a href="#' + esc(n.id) + '">' + esc(n.label) + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h2>Контакты</h2><p><a href="' + telHref + '">' + esc(ct.phone) + '</a></p><p><a href="mailto:' + esc(ct.email) + '">' + esc(ct.email) + '</a></p><p>' + esc(ct.address) + '</p>' +
