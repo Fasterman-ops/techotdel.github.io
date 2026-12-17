@@ -22,7 +22,7 @@ window.CONTENT = {
 
   /* ---------- Главный экран ---------- */
   hero: {
-    title: "Павильоны и террасы под ключ за 35 дней",
+    title: "Павильоны под ключ за 35 дней",
     lead: "Строим павильоны, террасы, навесы и веранды в Большом Сочи. Ставка под ключ — 70 000 ₽ за м², работа по договору, гарантия 12 месяцев.",
     primaryButton: "Рассчитать стоимость",
     maxButton: "Написать в Max",
@@ -101,33 +101,33 @@ window.CONTENT = {
         photos: []
       },
       {
-        title: "Каркас",
-        text: "Собираем металлокаркас и настил.",
+        title: "Каркас.",
+        text: "Собираем металлокаркас.",
         photos: [
-          { src: "images/stages/01-karkas.jpg", alt: "Монтаж каркаса павильона" },
-          { src: "images/stages/02-nastil.jpg", alt: "Настил пола на каркасе" }
+          { src: "images/stages/01-karkas.jpg", alt: "Монтаж каркаса террасы" }
         ]
       },
       {
-        title: "Кровля и остекление",
-        text: "Закрываем контур: кровля, водосток, остекление.",
+        title: "Установка каркаса, облицовка пола и кровля.",
+        text: "Закрываем контур: кровля, пол.",
         photos: [
-          { src: "images/stages/03-krovlya.jpg", alt: "Монтаж кровли павильона" },
-          { src: "images/stages/04-ostekleniye.jpg", alt: "Установка остекления" }
+          { src: "images/stages/02-krovlya.jpg", alt: "Монтаж кровли террасы" },
+          { src: "images/stages/03-oblicovka.jpg", alt: "Облицовка пола" }
         ]
       },
       {
-        title: "Отделка",
+        title: "Остекление и мебель.",
         text: "Внутренняя и внешняя отделка по выбранной комплектации.",
         photos: [
-          { src: "images/stages/05-otdelka.jpg", alt: "Внутренняя отделка павильона" }
+          { src: "images/stages/04-osteklenie.jpg", alt: "Остекление" },
+          { src: "images/stages/05-otdelka.jpg", alt: "Внутренняя отделка террасы" }
         ]
       },
       {
-        title: "Сдача",
+        title: "Сдача.",
         text: "Принимаем объект по акту. Дальше действует гарантия 12 месяцев.",
         photos: [
-          { src: "images/stages/06-gotovyi-vid.jpg", alt: "Готовый павильон после сдачи" }
+          { src: "images/stages/06-gotovyi-vid.jpg", alt: "Готовая терраса после сдачи" }
         ]
       }
     ]
